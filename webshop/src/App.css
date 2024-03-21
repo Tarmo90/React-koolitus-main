@@ -1,0 +1,51 @@
+.App {
+  text-align: center;
+}
+
+.textAligin {
+  text-align: center;
+}
+
+.lang {
+  width: 30px;
+  height: 30px;
+  margin: 5px;
+  transition: transform 0.3s ease;
+}
+
+.lang:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+.lan:active {
+  padding: 1px;
+}
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+  background-color: #c2f4f8; 
+}
+
+td, th {
+  border: 1px solid #000000;
+  text-align: left;
+  padding: 5px;
+}
+
+.delete-btn {
+  font-size: 8px;
+  border-radius: 7px; 
+}
+
+.edit-btn {
+  font-size: 15px;
+  border-radius: 7px;
+}
+
+.toast {
+  bottom: 20px;
+  right: 20px;
+}

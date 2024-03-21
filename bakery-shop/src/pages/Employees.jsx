@@ -17,7 +17,7 @@ function Employees() {
   useEffect(() => {
     fetch('https://reqres.in/api/users')
       .then(response => response.json())
-      .then(data => setEmployees.json(data.data))
+      .then(data => setEmployees(data.data))
   }, []);
   
   const deleteEmployee = (index) => {
